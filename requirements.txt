@@ -1,0 +1,18 @@
+# OpenVLA LoRA 微调依赖
+# 在安装前确保已装好与 CUDA 匹配的 torch（建议 torch>=2.2）
+
+torch>=2.2
+torchvision
+transformers==4.40.0
+tokenizers>=0.19
+sentencepiece
+timm==0.9.16
+accelerate>=0.30
+peft==0.11.0
+datasets
+h5py
+numpy
+pillow
+
+# 可选：flash-attn（OpenVLA 官方推荐，需单独按 CUDA 版本装）
+# pip install flash-attn --no-build-isolation
